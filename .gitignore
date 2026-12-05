@@ -1,0 +1,23 @@
+# Local environments and caches
+.sim2sim_env/
+.download_env/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+# Local third-party assets and generated artifacts
+assets/usd/
+assets/mjcf/mujoco_menagerie/
+logs/
+results/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.npz
+*.tfevents.*
+# Local config / secrets
+*.pem
+*.key
+configs/setup_env.sh

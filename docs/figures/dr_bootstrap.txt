@@ -1,0 +1,10 @@
+nominal                -6.25 pp  95% CI [-9.77, -2.73]
+mass_low               +1.17 pp  95% CI [-3.91, +5.86]
+mass_high              +0.78 pp  95% CI [-3.91, +5.47]
+pd_low                 +8.98 pp  95% CI [+4.30, +13.67]
+pd_high                -3.12 pp  95% CI [-7.42, +1.17]
+combined_hard          +48.83 pp  95% CI [+42.58, +55.08]
+combined_reverse       +23.44 pp  95% CI [+16.80, +30.47]
+Mean perturbed         +13.35 pp  95% CI [+10.03, +16.47]
+Worst-case             +44.92 pp  95% CI [+37.50, +51.95]
+Fixed trained policies; intervals reflect test-case variability only.
